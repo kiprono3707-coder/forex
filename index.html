@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Forex Trader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI Forex Trading Dashboard</h1>
+    <p>Smart forex signal analysis with risk management</p>
+  </header>
+
+  <section class="cards">
+    <div class="card">
+      <h2>EUR/USD</h2>
+      <p>Signal: <span class="buy">BUY</span></p>
+      <p>Confidence: 78%</p>
+    </div>
+
+    <div class="card">
+      <h2>GBP/USD</h2>
+      <p>Signal: <span class="sell">SELL</span></p>
+      <p>Confidence: 65%</p>
+    </div>
+
+    <div class="card">
+      <h2>USD/JPY</h2>
+      <p>Signal: <span class="buy">BUY</span></p>
+      <p>Confidence: 82%</p>
+    </div>
+  </section>
+
+  <section class="bot">
+    <h2>AI Trading Bot</h2>
+    <p>
+      The AI analyzes RSI, MACD, moving averages, candlestick patterns,
+      and news sentiment before generating a signal.
+    </p>
+
+    <button onclick="showMessage()">Run Analysis</button>
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <p>Risk Warning: Forex trading carries risk. No system can guarantee profits.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
